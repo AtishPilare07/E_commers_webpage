@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WhatsApp-inspired Chat UI — CampusVibe</title>
+  <link rel="stylesheet" href="style 8.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar / Contacts -->
+    <aside class="sidebar">
+      <header class="sidebar-header">
+        <div class="brand">
+          <div class="avatar">CV</div>
+          <div>
+            <h1>CampusVibe</h1>
+            <p class="subtitle">College Chats</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="theme-toggle" class="icon-btn" title="Toggle theme">
+            <!-- Sun / Moon icon toggled by JS -->
+            <svg id="icon-sun" viewBox="0 0 24 24" fill="none" width="20" height="20">
+              <path d="M12 4V2M12 22v-2M4 12H2M22 12h-2M5 5l-1.5-1.5M20.5 20.5 19 19M5 19l-1.5 1.5M20.5 3.5 19 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6" fill="none"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="search">
+        <input id="contact-search" type="search" placeholder="Search contacts or groups..." />
+      </div>
+
+      <div class="contacts" id="contacts">
+        <!-- JS populates contacts -->
+      </div>
+
+      <footer class="sidebar-footer">
+        <small>Logged in as <strong>Student</strong></small>
+      </footer>
+    </aside>
+
+    <!-- Main Chat Area -->
+    <main class="chat-area">
+      <div class="chat-header">
+        <div class="chat-info">
+          <div class="chat-avatar" id="chat-avatar">N</div>
+          <div>
+            <h2 id="chat-name">Select a chat</h2>
+            <p id="chat-status" class="muted">No chat selected</p>
+          </div>
+        </div>
+        <div class="chat-header-actions">
+          <button class="icon-btn" title="Start video call">📹</button>
+          <button class="icon-btn" title="Start voice call">📞</button>
+        </div>
+      </div>
+
+      <div class="messages-wrap" id="messages-wrap">
+        <div class="empty-state" id="empty-state">
+          <p>Pick a contact to start chatting — or try sending a message 😉</p>
+        </div>
+        <ul class="messages" id="messages"></ul>
+      </div>
+
+      <div class="composer">
+        <div class="composer-left">
+          <button id="attach" class="icon-btn" title="Attach (dummy)">📎</button>
+        </div>
+
+        <input id="message-input" type="text" placeholder="Type a message" autocomplete="off" />
+
+        <div class="composer-right">
+          <button id="send-btn" class="send-btn">Send</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
